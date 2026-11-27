@@ -16,12 +16,15 @@ This project analyses Flipkart product data. I cleaned the data using Python, st
 
 ## Project Files
 
-- `flipkart_data_cleaning.ipynb` – data cleaning and loading data into MySQL
+- `Flipkart Product Analytics & Business Intelligence Dashboard.ipynb` – data cleaning and loading data into MySQL
 - `flipkart_queries.sql` – SQL queries for the business questions
 - `app.py` – Streamlit app
 - `flipkart_dashboard.pbix` – Power BI dashboard
 - cleaned CSV files – output of the cleaning notebook
-
+- `Flipkart_Project_Documentation.docx` - Project Documentation
+- `Flipkart_Business_Insights_Report.docx` - Business Insights Report
+- `README.md` - Readme file with instruction
+  
 ---
 
 ## Data Cleaning
