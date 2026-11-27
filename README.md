@@ -177,7 +177,7 @@ I loaded the three cleaned CSV files into Power BI and created 4 measures: Total
 
 3. Keep the raw data files in the same folder as the notebook.
 4. Change the MySQL username and password in the notebook and `app.py`.
-5. Run `flipkart_data_cleaning.ipynb`. It cleans the data, saves the cleaned CSV files and loads them into MySQL.
+5. Run `Flipkart Product Analytics & Business Intelligence Dashboard.ipynb`. It cleans the data, saves the cleaned CSV files and loads them into MySQL.
 6. Run the queries in `flipkart_queries.sql` using MySQL Workbench.
 7. Open the terminal in the project folder and start the Streamlit app:
    streamlit run app.py
